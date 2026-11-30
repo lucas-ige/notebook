@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <!--
+
+      Copyright (C) 2026 Institut des Géosciences de l'Environnement, Grenoble.
+
+      This content is released under the terms of the Creative Commons Attribution Non Commercial Share Alike 4.0
+      International license (CC-BY-NC-SA-4.0). More information about this license can be found at:
+
+      https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+    -->
+
+  <head>
+    <title>Lucas' notebook (git)</title>
+    <meta charset="UTF-8"/>
+    <meta name="description" content="Lucas' notebook  (git)"/>
+    <meta name="keywords" content="notebook computing"/>
+    <meta name="author" content="134368131+lucas-ige@users.noreply.github.com"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="commons.css"/>
+  </head>
+
+  <body>
+
+    <header>
+      Lucas's notebook: git
+    </header>
+
+    <nav class="main">
+      <div><a href="../index.html">Home</a></div>
+      <div class="dropdown"><a class="active" href="./index.html">Computing</a>
+        <div>
+          <a class="active" href="./git.html">Git</a>
+          <a href="./c.html">C</a>
+          <a href="./python.html">Python</a>
+          <a href="./html.html">HTML</a>
+          <a href="./javascript.html">JavaScript</a>
+          <a href="./macos.html">MacOS</a>
+          <a href="./misc.html">Miscellaneous</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+
+      <h1>Working with multiple branches</h1>
+
+      <p>There is a branch on a remote but this branch does not exist locally, and I want it locally:</p>
+
+      <pre><code>git fetch $remote_name
+git branch $local_branch_name $remote_name/$remote_branch_name</pre></code>
+
+      <p>There is a local branch which does not exist on the remote, and I want it on the remote:</p>
+
+      <pre><code>git checkout $local_branch_name
+git push [-u] $remote_name $remote_branch_name</pre></code>
+
+      I have been working on a feature branch, but the main branch has advanced in the meantime. I want to rebase so
+      that my feature branch has the changes made in the main (remember that rebasing changes the history!):
+
+      <pre><code>git checkout $feature_branch
+git rebase $main_branch</pre></code>
+
+    </main>
+
+    <footer>
+      <p>Copyright &copy; 2026 Institut des Géosciences de l'Environnement, Grenoble.</p>
+      <p>This content is licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC-BY-NC-SA-4.0</a>.
+      </p>
+    </footer>
+
+  </body>
+
+</html>
