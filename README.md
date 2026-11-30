@@ -1,6 +1,6 @@
 This repository is a website that contains notes on various topics.
 
-The website is published [here](https://lucas-ige.github.io).
+The website is published [here](https://lucas-ige.github.io/notebook/).
 
 # No LLMs
 
