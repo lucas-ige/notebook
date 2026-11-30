@@ -1,5 +1,7 @@
 This repository is a website that contains notes on various topics.
 
+The website is published [here](https://lucas-ige.github.io).
+
 # No LLMs
 
 This content has been entirely written "by hand" (on a computer), without the use of LLMs at any stage of the process.
