@@ -1,0 +1,21 @@
+# Copyright (C) 2026 Institut des Géosciences de l'Environnement, Grenoble.
+#
+# This content is released under the terms of the Creative Commons Attribution
+# Non Commercial Share Alike 4.0 International license (CC-BY-NC-SA-4.0). More
+# information about this license can be found at:
+#
+# https://creativecommons.org/licenses/by-nc-sa/4.0/
+#
+# This file maps the HTML files of this repository to the names they should
+# have in the website's menus. The order of the files below defines their order
+# in the menus.
+
+index.html,                 Home
+computing/index.html,       Computing
+computing/git.html,         Git
+computing/c.html,           C
+computing/python.html,      Python
+computing/html.html,        HTML
+computing/javascript.html,  JavaScript
+computing/macos.html,       MacOS
+computing/misc.html,        Miscellaneous
