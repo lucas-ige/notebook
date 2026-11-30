@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <!--
+
+      Copyright (C) 2026 Institut des Géosciences de l'Environnement, Grenoble.
+
+      This content is released under the terms of the Creative Commons Attribution Non Commercial Share Alike 4.0
+      International license (CC-BY-NC-SA-4.0). More information about this license can be found at:
+
+      https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+    -->
+
+  <head>
+    <title>Lucas' notebook (shell)</title>
+    <meta charset="UTF-8"/>
+    <meta name="description" content="Lucas' notebook  (shell)"/>
+    <meta name="keywords" content="notebook computing shell"/>
+    <meta name="author" content="134368131+lucas-ige@users.noreply.github.com"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="../commons.css"/>
+  </head>
+
+  <body>
+
+    <header>
+      Lucas's notebook: shell
+    </header>
+
+    <nav class="main">
+      <div><a href="../index.html">Home</a></div>
+      <div class="dropdown"><a href="../dens/index.html">Solver</a>
+        <div>
+          <a href="../dens/onedim.html">1D</a>
+          <a href="../dens/twodim.html">2D</a>
+        </div>
+      </div>
+      <div class="dropdown"><a class="active" href="./index.html">Notebook</a>
+        <div>
+          <a href="./git.html">Git</a>
+          <a href="./c.html">C</a>
+          <a class="active" href="./python.html">Python</a>
+          <a href="./html.html">HTML</a>
+          <a href="./javascript.html">JavaScript</a>
+          <a href="./macos.html">MacOS</a>
+          <a href="./misc.html">Miscellaneous</a>
+        </div>
+      </div>
+      <div class="dropdown"><a href="../tests/index.html">Tests</a>
+        <div>
+          <a href="../tests/comres.html">Commons</a>
+          <a href="../tests/lib_mathparser.html">MathParser</a>
+          <a href="../tests/dens.html">Solver</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+
+      <h1>Remove needless spaces</h1>
+
+      <p>Use the following pipe to remove needless spaces:</p>
+
+      <pre><code>cat example.txt | awk '{$1=$1;print}'</code></pre>
+
+      <p>This removes:</p>
+
+      <ul>
+        <li>Leading spaces at the beginning of each line</li>
+        <li>Trailing spaces at the end of each line</li>
+        <li>Repeated spaces inside each line</li>
+      </ul>
+
+      <p>Here "space" means any kind of space (actual space, tab, etc.)</p>
+
+      <p>This works in all shells.</p>
+
+    </main>
+
+    <footer>
+      <p>Copyright &copy; 2026 Institut des Géosciences de l'Environnement, Grenoble.</p>
+      <p>This content is licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC-BY-NC-SA-4.0</a>.
+      </p>
+    </footer>
+
+  </body>
+
+</html>
